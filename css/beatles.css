@@ -55,9 +55,11 @@ body.light-theme .flip-back{background:#D0CCBC}
 .sec-title{font-family:var(--serif);font-size:clamp(26px,4vw,44px);font-weight:700;line-height:1.1;margin-bottom:32px}
 .side-label{font-size:9px;letter-spacing:4px;text-transform:uppercase;color:#666;margin:28px 0 14px;font-weight:700}
 
-/* TRACK GRID */
-.track-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:2px}
-.track{background:var(--bg2);padding:20px 24px;border-left:3px solid transparent;transition:border-color .18s,background .18s;cursor:default}
+/* TRACK GRID — CSS multi-column masonry: packs tracks by actual height instead of
+   row-locked grid cells, so short cards never stretch to match a long neighbor and
+   an odd track count never leaves a bare gap in the last row. */
+.track-grid{columns:270px 3;column-gap:2px;column-fill:balance}
+.track{background:var(--bg2);padding:20px 24px;border-left:3px solid transparent;transition:border-color .18s,background .18s;cursor:default;break-inside:avoid;-webkit-column-break-inside:avoid;margin-bottom:2px;display:inline-block;width:100%;vertical-align:top}
 .track:hover{border-left-color:var(--primary);background:#131313}
 .track.hero-track{border-left-color:var(--accent)}
 .track-num{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#666;margin-bottom:5px;font-weight:700}
@@ -68,17 +70,19 @@ body.light-theme .flip-back{background:#D0CCBC}
 
 /* FLIP CARDS */
 .flip-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:4px}
-.flip-card{height:206px;perspective:1000px;cursor:pointer}
+.flip-card{height:260px;perspective:1000px;cursor:pointer}
 .flip-inner{position:relative;width:100%;height:100%;transition:transform .5s cubic-bezier(.4,0,.2,1);transform-style:preserve-3d}
 .flip-card:hover .flip-inner,.flip-card.flipped .flip-inner{transform:rotateY(180deg)}
-.flip-front,.flip-back{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:24px;display:flex;flex-direction:column;justify-content:center}
+.flip-front,.flip-back{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:24px;display:flex;flex-direction:column;justify-content:center;overflow-y:auto;scrollbar-width:thin}
 .flip-front{background:var(--bg2);border:1px solid var(--subtle);border-top:3px solid var(--primary)}
-.flip-back{background:#0f0a02;border:1px solid #2a1a04;border-top:3px solid var(--accent);transform:rotateY(180deg)}
+.flip-back{background:#0f0a02;border:1px solid #2a1a04;border-top:3px solid var(--accent);transform:rotateY(180deg);justify-content:flex-start}
+.flip-back::-webkit-scrollbar{width:4px}
+.flip-back::-webkit-scrollbar-thumb{background:var(--accent);opacity:.5}
 .f-icon{font-size:24px;margin-bottom:10px}
 .f-title{font-weight:700;font-size:13.5px;color:var(--cream);line-height:1.3}
 .f-hint{font-size:9px;color:#666;margin-top:auto;letter-spacing:2px;text-transform:uppercase}
 .f-label{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--primary);margin-bottom:7px;font-weight:600}
-.f-body{font-size:14px;color:#ccc;line-height:1.65}
+.f-body{font-size:13px;color:#ccc;line-height:1.55}
 
 /* BANNER */
 .banner{padding:60px 40px;text-align:center}
@@ -316,11 +320,11 @@ body.light-theme .tc-solo-text{color:#888}
   .home-wrap{padding:48px 20px}
 
   /* Track grid: single column on mobile */
-  .track-grid{grid-template-columns:1fr}
+  .track-grid{columns:1}
 
   /* Flip grid: 2 cols on tablet, 1 on phone */
   .flip-grid{grid-template-columns:repeat(2,1fr)}
-  .flip-card{height:190px}
+  .flip-card{height:230px}
   .f-body{font-size:11px}
 
   /* Prev/next */
