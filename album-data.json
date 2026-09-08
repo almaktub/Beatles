@@ -1,0 +1,74 @@
+[
+  {
+    "file": "01-please-please-me.html",
+    "id": "01",
+    "name": "Please Please Me",
+    "year": 1963
+  },
+  {
+    "file": "02-with-the-beatles.html",
+    "id": "02",
+    "name": "With the Beatles",
+    "year": 1963
+  },
+  {
+    "file": "03-a-hard-days-night.html",
+    "id": "03",
+    "name": "A Hard Day's Night",
+    "year": 1964
+  },
+  {
+    "file": "04-beatles-for-sale.html",
+    "id": "04",
+    "name": "Beatles for Sale",
+    "year": 1964
+  },
+  {
+    "file": "05-help.html",
+    "id": "05",
+    "name": "Help!",
+    "year": 1965
+  },
+  {
+    "file": "06-rubber-soul.html",
+    "id": "06",
+    "name": "Rubber Soul",
+    "year": 1965
+  },
+  {
+    "file": "07-revolver.html",
+    "id": "07",
+    "name": "Revolver",
+    "year": 1966
+  },
+  {
+    "file": "08-sgt-peppers.html",
+    "id": "08",
+    "name": "Sgt. Pepper's",
+    "year": 1967
+  },
+  {
+    "file": "09-magical-mystery-tour.html",
+    "id": "09",
+    "name": "Magical Mystery Tour",
+    "year": 1967
+  },
+  {
+    "file": "10-white-album.html",
+    "id": "10",
+    "name": "The White Album",
+    "year": 1968
+  },
+  {
+    "file": "11-abbey-road.html",
+    "id": "11",
+    "name": "Abbey Road",
+    "year": 1969
+  },
+  {
+    "file": "12-let-it-be.html",
+    "id": "12",
+    "name": "Let It Be",
+    "year": 1970
+  }
+]

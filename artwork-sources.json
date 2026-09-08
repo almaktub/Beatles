@@ -1,0 +1,62 @@
+[
+  {
+    "local": "images/cover-01.jpg",
+    "url": "https://www.thebeatles.com/sites/default/files/styles/responsive_thumbnail_mobile/public/2021-06/Please%20Please%20Me.jpg?itok=tzOPWi8O",
+    "alt": "Please Please Me"
+  },
+  {
+    "local": "images/cover-02.jpg",
+    "url": "https://www.thebeatles.com/sites/default/files/styles/responsive_thumbnail_mobile/public/2021-06/With%20the%20Beatles.jpg?itok=3cGBeX7f",
+    "alt": "With The Beatles"
+  },
+  {
+    "local": "images/cover-03.jpg",
+    "url": "https://www.thebeatles.com/sites/default/files/styles/responsive_thumbnail_mobile/public/2021-06/A%20Hard%20Days%20Night.jpg?itok=gDdWFeas",
+    "alt": "A Hard Day&#039;s Night album"
+  },
+  {
+    "local": "images/cover-04.jpg",
+    "url": "https://www.thebeatles.com/sites/default/files/styles/responsive_thumbnail_mobile/public/2021-06/The%20Beatles%20for%20Sale.jpg?itok=wCTmlGz3",
+    "alt": "Beatles For Sale"
+  },
+  {
+    "local": "images/cover-05.jpg",
+    "url": "https://www.thebeatles.com/sites/default/files/styles/responsive_thumbnail_mobile/public/2021-06/Help.jpg?itok=Jz2wnyjj",
+    "alt": "Help! album cover"
+  },
+  {
+    "local": "images/cover-06.jpg",
+    "url": "https://www.thebeatles.com/sites/default/files/styles/responsive_thumbnail_mobile/public/2021-06/Rubber%20Soul.jpg?itok=TsRSHu1Q",
+    "alt": "Rubber Soul album cover"
+  },
+  {
+    "local": "images/cover-07.jpg",
+    "url": "https://www.thebeatles.com/sites/default/files/styles/responsive_thumbnail_mobile/public/2021-06/Revolver.jpg?itok=J0Q8YaGs",
+    "alt": "Revolver album cover"
+  },
+  {
+    "local": "images/cover-08.jpg",
+    "url": "https://www.thebeatles.com/sites/default/files/styles/responsive_thumbnail_mobile/public/2021-06/Sgt%20Pepper.jpg?itok=0CcJLuzl",
+    "alt": "Sgt Pepper&#039;s Lonely Hearts Club Band"
+  },
+  {
+    "local": "images/cover-09.jpg",
+    "url": "https://www.thebeatles.com/sites/default/files/styles/responsive_thumbnail_mobile/public/2021-06/Magical-Mystery-Tour.jpg?itok=8midCi2f",
+    "alt": "Magical Mystery Tour album cover"
+  },
+  {
+    "local": "images/cover-10.jpg",
+    "url": "https://www.thebeatles.com/sites/default/files/styles/responsive_thumbnail_mobile/public/2021-06/WA_Press_26.jpg?itok=WwQjTuUy",
+    "alt": "The Beatles (White Album)"
+  },
+  {
+    "local": "images/cover-11.jpg",
+    "url": "https://www.thebeatles.com/sites/default/files/styles/responsive_thumbnail_mobile/public/2021-06/Abbey%20Road.jpg?itok=OWcQY3Ee",
+    "alt": "Abbey Road album cover"
+  },
+  {
+    "local": "images/cover-12.jpg",
+    "url": "https://www.thebeatles.com/sites/default/files/styles/responsive_thumbnail_mobile/public/2021-06/CoverLetItBe.jpg?itok=giGHBt2f",
+    "alt": "Let It Be album cover"
+  }
+]
