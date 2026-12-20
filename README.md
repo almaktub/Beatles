@@ -1,26 +1,28 @@
-# The Beatles: A Guide for the Skeptic
+# The Beatles — A Guide for the Sceptic
 
-Version 1 preview. Open index.html in a browser. Keep the whole folder together.
+A static website built for one purpose: convincing someone who has never got the hype to sit down, listen, and understand why four people from Liverpool changed everything.
 
-The original D:\Maximus\Projects\Beatles folder is unaltered. This version was made from its current working files. Future edits should begin with a new version folder or a backup.
+---
 
-## What changed
+**12 albums. 12 pages. No fluff.**
 
-New homepage with a record-sleeve composition, four interactive listening routes, an era filter, revised album summaries, and three sourced historical examples. All twelve album pages retain their own cover-derived palettes, with cover artwork, clearer typography, track links, and roomier track notes. Personnel controls remain available; flip cards now support keyboard activation. Content stays visible without scroll animations.
+Each album gets its own colour palette pulled from the cover art, a track-by-track breakdown that is actually worth reading, and a set of flip cards with the facts that make you stop and go *wait, really?*
 
-The Revolver opening was revised to distinguish Beatles vocals from instrumental performance on Eleanor Rigby and to clarify the sequence of recording and the final tour. Unsupported engineer-age wording was removed from that page. Most existing album prose and session credits are retained and have not received a complete factual audit. The original twelve-page selection is described as a curated guide, rather than a complete discography.
+The home page makes the historical case — not the musical one. It is aimed at the kind of person who responds better to *73 million Americans watched them on TV fourteen months after JFK was shot* than to *the harmonies are really nice.*
 
-## Sources and assets
+---
 
-New homepage historical notes link directly to the relevant sources:
+### What's inside
 
-- https://www.abbeyroad.com/news/inside-abbey-road-artificial-double-tracking-2530
-- https://www.thebeatles.com/eleanor-rigby-0
-- https://www.thebeatles.com/revolver
-- https://www.thebeatles.com/albums
+```
+beatles/
+  index.html          — home page + full historical brief
+  css/                — shared styles and animations
+  albums/             — one page per album, 01 through 12
+```
 
-Cover thumbnails were downloaded from the official Beatles album listing. Exact image URLs are recorded in artwork-sources.json. Images remain the property of their respective rights holders; attribution here does not grant a publication license. Existing project photos are retained in images. Fonts load from Google Fonts with system fallbacks. All cover images are stored locally.
+Drop the folder into a GitHub repo, enable Pages, done. No build step. No dependencies. Just HTML, CSS, and a little JavaScript for the flip cards and scroll animations.
 
-## Validation
+---
 
-JavaScript syntax checked. All local page and asset references resolve. Each of the twelve album pages has its cover, main heading, track anchor, and original interaction script. Browser checks covered desktop and phone layouts, recommendation changes and their links, era filtering and counts, and a personnel disclosure. No audio is embedded; the buttons open reading guides.
+*Start with Sgt. Pepper's. If that doesn't land, go to Revolver. One of them always does.*
